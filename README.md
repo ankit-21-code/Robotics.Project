@@ -51,6 +51,6 @@ the DC geared motors.
 - Automatic Mode
 - Speed Control
 
-## 👨‍💻 Developed By
+## 👨‍💻 Developed By Our Team 
 ANKIT, Himanshu Kumar, Gaurav Kumar 
 BTech Electronics & Communication Engineering
